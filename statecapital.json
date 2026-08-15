@@ -1,0 +1,252 @@
+[
+    {
+        "id": 1,
+        "state": "Texas",
+        "capital": "Austin"
+    },
+    {
+        "id": 2,
+        "state": "Alabama",
+        "capital": "Montgomery"
+    },
+    {
+        "id": 3,
+        "state": "Alaska",
+        "capital": "Juneau"
+    },
+    {
+        "id": 4,
+        "state": "Arizona",
+        "capital": "Phoenix"
+    },
+    {
+        "id": 5,
+        "state": "Arkansas",
+        "capital": "Little Rock"
+    },
+    {
+        "id": 6,
+        "state": "California",
+        "capital": "Sacramento"
+    },
+    {
+        "id": 7,
+        "state": "Colorado",
+        "capital": "Denver"
+    },
+    {
+        "id": 8,
+        "state": "Connecticut",
+        "capital": "Hartford"
+    },
+    {
+        "id": 9,
+        "state": "Delaware",
+        "capital": "Dover"
+    },
+    {
+        "id": 10,
+        "state": "Florida",
+        "capital": "Tallahassee"
+    },
+    {
+        "id": 11,
+        "state": "Georgia",
+        "capital": "Atlanta"
+    },
+    {
+        "id": 12,
+        "state": "Hawaii",
+        "capital": "Honolulu"
+    },
+    {
+        "id": 13,
+        "state": "Idaho",
+        "capital": "Boise"
+    },
+    {
+        "id": 14,
+        "state": "Illinois",
+        "capital": "Springfield"
+    },
+    {
+        "id": 15,
+        "state": "Indiana",
+        "capital": "Indianapolis"
+    },
+    {
+        "id": 16,
+        "state": "Iowa",
+        "capital": "Des Moines"
+    },
+    {
+        "id": 17,
+        "state": "Kansas",
+        "capital": "Topeka"
+    },
+    {
+        "id": 18,
+        "state": "Kentucky",
+        "capital": "Frankfort"
+    },
+    {
+        "id": 19,
+        "state": "Louisiana",
+        "capital": "Baton Rouge"
+    },
+    {
+        "id": 20,
+        "state": "Maine",
+        "capital": "Augusta"
+    },
+    {
+        "id": 21,
+        "state": "Maryland",
+        "capital": "Annapolis"
+    },
+    {
+        "id": 22,
+        "state": "Massachusetts",
+        "capital": "Boston"
+    },
+    {
+        "id": 23,
+        "state": "Michigan",
+        "capital": "Lansing"
+    },
+    {
+        "id": 24,
+        "state": "Minnesota",
+        "capital": "Saint Paul"
+    },
+    {
+        "id": 25,
+        "state": "Mississippi",
+        "capital": "Jackson"
+    },
+    {
+        "id": 26,
+        "state": "Missouri",
+        "capital": "Jefferson City"
+    },
+    {
+        "id": 27,
+        "state": "Montana",
+        "capital": "Helena"
+    },
+    {
+        "id": 28,
+        "state": "Nebraska",
+        "capital": "Lincoln"
+    },
+    {
+        "id": 29,
+        "state": "Nevada",
+        "capital": "Carson City"
+    },
+    {
+        "id": 30,
+        "state": "New Hampshire",
+        "capital": "Concord"
+    },
+    {
+        "id": 31,
+        "state": "New Jersey",
+        "capital": "Trenton"
+    },
+    {
+        "id": 32,
+        "state": "New Mexico",
+        "capital": "Santa Fe"
+    },
+    {
+        "id": 33,
+        "state": "New York",
+        "capital": "Albany"
+    },
+    {
+        "id": 34,
+        "state": "North Carolina",
+        "capital": "Raleigh"
+    },
+    {
+        "id": 35,
+        "state": "North Dakota",
+        "capital": "Bismarck"
+    },
+    {
+        "id": 36,
+        "state": "Ohio",
+        "capital": "Columbus"
+    },
+    {
+        "id": 37,
+        "state": "Oklahoma",
+        "capital": "Oklahoma City"
+    },
+    {
+        "id": 38,
+        "state": "Oregon",
+        "capital": "Salem"
+    },
+    {
+        "id": 39,
+        "state": "Pennsylvania",
+        "capital": "Harrisburg"
+    },
+    {
+        "id": 40,
+        "state": "Rhode Island",
+        "capital": "Providence"
+    },
+    {
+        "id": 41,
+        "state": "South Carolina",
+        "capital": "Columbia"
+    },
+    {
+        "id": 42,
+        "state": "South Dakota",
+        "capital": "Pierre"
+    },
+    {
+        "id": 43,
+        "state": "Tennessee",
+        "capital": "Nashville"
+    },
+    {
+        "id": 44,
+        "state": "Utah",
+        "capital": "Salt Lake City"
+    },
+    {
+        "id": 45,
+        "state": "Vermont",
+        "capital": "Montpelier"
+    },
+    {
+        "id": 46,
+        "state": "Virginia",
+        "capital": "Richmond"
+    },
+    {
+        "id": 47,
+        "state": "Washington",
+        "capital": "Olympia"
+    },
+    {
+        "id": 48,
+        "state": "West Virginia",
+        "capital": "Charleston"
+    },
+    {
+        "id": 49,
+        "state": "Wisconsin",
+        "capital": "Madison"
+    },
+    {
+        "id": 50,
+        "state": "Wyoming",
+        "capital": "Cheyenne"
+    }
+]
